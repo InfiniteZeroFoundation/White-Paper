@@ -16,7 +16,7 @@ Infinitezero is an open network for training AI. The model travels to the data, 
 <a href="Infinitezero-Whitepaper.pdf"><img src="assets/whitepaper-cover.jpg" width="270" alt="Cover of the Infinitezero white paper"></a>
 <h3><a href="Infinitezero-Whitepaper.pdf">White paper</a></h3>
 <b>The full design.</b> Protocol, threat model and references.<br>
-<sub>36 pages · Version 2.1 · December 2026</sub>
+<sub>36 pages · December 2026</sub>
 </td>
 </tr>
 </table>
@@ -63,7 +63,6 @@ The aim is to avoid a central gatekeeper: a single company or institution that d
   author = {Nash, Abraham},
   year   = {2026},
   month  = dec,
-  note   = {Version 2.1},
   url    = {https://github.com/InfiniteZeroFoundation/White-Paper}
 }
 ```
@@ -85,7 +84,7 @@ Questions: abrahamnash@protonmail.com
 
 📄 [Read the PDF](archive/Decentralized%20Intelligence%20Network%20%28DIN%29.pdf) (23 pages) · [Read it on arXiv](https://arxiv.org/abs/2407.02461) (first published 2024)
 
-Abraham Nash wrote it as a PhD student in the Department of Computer Science, University of Oxford. The project has since been renamed from DIN to Infinitezero, and version 2 replaces it as the description of the design.
+Abraham Nash wrote it as a PhD student in the Department of Computer Science, University of Oxford. The project has since been renamed from DIN to Infinitezero, and the white paper above is now the description of the design.
 
 ---
 

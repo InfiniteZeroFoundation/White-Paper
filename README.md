@@ -80,9 +80,9 @@ Questions: abrahamnash@protonmail.com
 
 ## Archive
 
-| Paper | Date | |
+| Paper | First published | |
 | :--- | :--- | :--- |
-| [Decentralized Intelligence Network (DIN)](archive/Decentralized%20Intelligence%20Network%20%28DIN%29.pdf) | 2024 | The original paper, 23 pages, also on [arXiv](https://arxiv.org/abs/2407.02461). Abraham Nash wrote it as a PhD student in the Department of Computer Science, University of Oxford. The project has since been renamed, and version 2 replaces it. |
+| [Decentralized Intelligence Network (DIN)](archive/Decentralized%20Intelligence%20Network%20%28DIN%29.pdf) | 2024 | The original paper, 23 pages. It first appeared on [arXiv](https://arxiv.org/abs/2407.02461). Abraham Nash wrote it as a PhD student in the Department of Computer Science, University of Oxford. The project has since been renamed, and version 2 replaces it. |
 
 ---
 

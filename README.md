@@ -16,7 +16,7 @@ Infinitezero is an open network for training AI. The model travels to the data, 
 <a href="Infinitezero-Whitepaper.pdf"><img src="assets/whitepaper-cover.jpg" width="270" alt="Cover of the Infinitezero white paper"></a>
 <h3><a href="Infinitezero-Whitepaper.pdf">White paper</a></h3>
 <b>The full design.</b> Protocol, threat model and references.<br>
-<sub>34 pages · Version 2.1 · December 2026</sub>
+<sub>36 pages · Version 2.1 · December 2026</sub>
 </td>
 </tr>
 </table>
@@ -30,7 +30,7 @@ Infinitezero is an open network for training AI. The model travels to the data, 
 | If you want to know | Read |
 | :--- | :--- |
 | The problem, and why data stays put | Sections 1 and 2 |
-| How it compares with other work | Section 3 |
+| How it differs from other decentralized AI projects | Section 3, Tables 1 and 2 |
 | How a round runs, step by step | Sections 4 and 5 |
 | What could go wrong, and the defenses | Section 6 |
 | Where it could be used | Section 7 |

@@ -85,15 +85,36 @@ Aggregators must produce identical files, or honest ones could be penalized.
 
 ## Who else is building
 
+Others share computing power, models or data. Infinitezero shares learning: the data stays, the model travels, and what it learned is checked in the open. The white paper covers this in section 3.
+
+**Learning from data where it lives**
+
 | Project | What it does | How we differ |
 | :--- | :--- | :--- |
-| [OpenMined](https://openmined.org) | A non-profit building tools to compute on data that stays with its owners. | We add open participation and staked, randomly drawn auditors on a public blockchain. |
-| [Flower](https://arxiv.org/abs/2007.14390) | A widely used open-source toolkit for federated learning. | It's a toolkit with a coordinating server. We are an open network. |
+| [FLock](https://arxiv.org/abs/2211.04344) | Federated learning on a blockchain. Everyone stakes, and a random committee votes on the combined model. | The closest to us. Our Participants don't stake, checking is a separate role, and each update is scored *before* it is combined. |
+| [BFLC](https://arxiv.org/abs/2004.00773) | Replaces the central server with a committee that checks updates. | Community managers approve devices. We are open to anyone, and checking is a separate role. |
 | [Swarm Learning](https://doi.org/10.1038/s41586-021-03583-3) | Clinical models trained together over a permissioned blockchain. | Known institutions only. We are open to anyone. |
-| [BFLC](https://arxiv.org/abs/2004.00773) | Replaces the central server with a committee that checks updates. | The closest design. We split checking and combining into two roles. |
-| [Vana](https://vana.org/posts/vana-whitepaper) | People pool their data and negotiate its use in AI. | We send the model to the data, instead of pooling the data. |
-| [Covenant-72B](https://arxiv.org/abs/2603.08163) and [INTELLECT-1](https://arxiv.org/abs/2412.01152) | Large language models trained across the internet on shared computers. | They share computing power on public data. We learn from private data where it lives. |
+
+**Computing power, to train a model together**
+
+| Project | What it does | How we differ |
+| :--- | :--- | :--- |
+| [Prime Intellect](https://arxiv.org/abs/2412.01152), [Nous Research](https://nousresearch.com/introducing-hermes-4-3/), [Pluralis](https://arxiv.org/abs/2607.13332), [Covenant](https://arxiv.org/abs/2603.08163) | Train large language models across the internet on contributed computers. | They train on public or gathered data. We send the model to private data. |
+| [Gensyn](https://arxiv.org/abs/2502.19405), [0G](https://arxiv.org/abs/2506.21263), [Macrocosmos](https://arxiv.org/abs/2507.17766) | Methods for training across many machines, or for checking that it was done correctly. | A checker there can re-run the work. Nobody can re-run training on private data, so we score the result. |
+
+**Other neighbors**
+
+| Project | What it does | How we differ |
+| :--- | :--- | :--- |
+| [Akash](https://akash.network/docs/getting-started/what-is-akash/), [io.net](https://docs.io.net/docs/faq), [Render](https://know.rendernetwork.com/) | Computing power for rent. | They supply machines for any job. Our Participants train on their own devices. |
+| [Bittensor](https://bittensor.com/whitepaper), [Allora](https://allora.network/allora-litepaper.pdf), [Fortytwo](https://arxiv.org/abs/2510.24801), [Sentient](https://arxiv.org/abs/2411.03887) | Rank, combine or protect the output of models. | Here many people improve one model together. |
+| [Vana](https://vana.org/posts/vana-whitepaper), [Sahara AI](https://saharaai.com/learn/litepaper) | Pool or license data for AI. | We send the model to the data. Raw data is not pooled or handed over. |
+| [Ocean Protocol](https://oceanprotocol.com/learn/compute-to-data), [OpenMined](https://openmined.org) | Let approved work run on private data that stays with its owner. | Many owners train one model together, and every update is scored. |
+| [Phala](https://docs.phala.network/phala-cloud/confidential-ai/overview), [Nillion](https://docs.nillion.com/blind-computer/build/llms/overview) | Run AI inside protected hardware. | We take the model to the data's own device. |
+| [Flower](https://arxiv.org/abs/2007.14390), [NVIDIA FLARE](https://arxiv.org/abs/2210.13291), [FedML](https://arxiv.org/abs/2007.13518) | Open-source software for federated learning. | An organization uses these tools to run its own group. We are an open network. |
 | [Solid](https://solidproject.org) | An open standard for keeping personal data in your own "pod". | A natural home for the data our network would learn from. |
+
+The list isn't complete, and many of these could work together with Infinitezero. If we've missed or misdescribed a project, please open a pull request.
 
 For the bigger picture, see the Decentralization Research Center's report, [Alternatives to Concentrated AI](https://thedrcenter.org/research/alternatives-to-concentrated-ai) (October 2026), based on 36 interviews with people building and studying these systems.
 

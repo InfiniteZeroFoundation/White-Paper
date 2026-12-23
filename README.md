@@ -16,7 +16,7 @@ Infinitezero is an open network for training AI. The model travels to the data, 
 <a href="Infinitezero-Whitepaper.pdf"><img src="assets/whitepaper-cover.jpg" width="270" alt="Cover of the Infinitezero white paper"></a>
 <h3><a href="Infinitezero-Whitepaper.pdf">White paper</a></h3>
 <b>The full design.</b> Protocol, threat model and references.<br>
-<sub>32 pages · Version 2 · December 2026</sub>
+<sub>34 pages · Version 2.1 · December 2026</sub>
 </td>
 </tr>
 </table>
@@ -35,7 +35,7 @@ Infinitezero is an open network for training AI. The model travels to the data, 
 | What could go wrong, and the defenses | Section 6 |
 | Where it could be used | Section 7 |
 | Staking, governance and public goods | Section 8 |
-| What is still unsolved | Section 9 |
+| What is still unsolved, and what test networks should measure | Section 9 |
 
 <details>
 <summary><b>Read the abstract</b></summary>
@@ -63,7 +63,7 @@ The aim is to avoid a central gatekeeper: a single company or institution that d
   author = {Nash, Abraham},
   year   = {2026},
   month  = dec,
-  note   = {Version 2},
+  note   = {Version 2.1},
   url    = {https://github.com/InfiniteZeroFoundation/White-Paper}
 }
 ```

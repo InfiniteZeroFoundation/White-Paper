@@ -72,6 +72,7 @@ The aim is to avoid a central gatekeeper: a single company or institution that d
 
 ## Go further
 
+- **[Research](RESEARCH.md)**: the reading list behind the paper, in plain words
 - **[Website](https://infinitezero.network)**
 - **[DevNet](https://github.com/InfiniteZeroFoundation/DevNet)**: the code, and [how the network works today](https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation)
 - **[Protocol proposals (IZPs)](https://github.com/InfiniteZeroFoundation/IZPs)**: how changes are proposed and agreed

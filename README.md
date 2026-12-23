@@ -2,7 +2,7 @@
 
 **Decentralized intelligence: training AI where the data lives**
 
-Abraham Nash · Version 2 · December 2026 · 33 pages
+Abraham Nash · Version 2 · December 2026 · 31 pages
 
 📄 **[Read the white paper (PDF)](Infinitezero-Whitepaper.pdf)**
 

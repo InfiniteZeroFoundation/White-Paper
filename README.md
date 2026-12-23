@@ -1,12 +1,45 @@
-# Infinitezero White Paper
+# Infinitezero Papers
 
 **Decentralized intelligence: training AI where the data lives**
 
-Abraham Nash · Version 2 · December 2026 · 32 pages
+Infinitezero is an open network for training AI. The model travels to the data, learns there, and brings back only what it learned. The raw data stays where it is.
 
-📄 **[Read the white paper (PDF)](Infinitezero-Whitepaper.pdf)**
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="Infinitezero-Litepaper.pdf"><img src="assets/litepaper-cover.jpg" width="270" alt="Cover of the Infinitezero litepaper"></a>
+<h3><a href="Infinitezero-Litepaper.pdf">Litepaper</a></h3>
+<b>Start here.</b> The idea in pictures and plain words.<br>
+<sub>6 pages · December 2026</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="Infinitezero-Whitepaper.pdf"><img src="assets/whitepaper-cover.jpg" width="270" alt="Cover of the Infinitezero white paper"></a>
+<h3><a href="Infinitezero-Whitepaper.pdf">White paper</a></h3>
+<b>The full design.</b> Protocol, threat model and references.<br>
+<sub>32 pages · Version 2 · December 2026</sub>
+</td>
+</tr>
+</table>
 
-## Abstract
+## One training round
+
+<p align="center"><img src="assets/one-round.png" width="900" alt="Six steps: someone brings a model; it travels to the data; it learns at home; only the update leaves; auditors check it; aggregators combine it into a better model and the next round begins."></p>
+
+## What's in the white paper
+
+| If you want to know | Read |
+| :--- | :--- |
+| The problem, and why data stays put | Sections 1 and 2 |
+| How it compares with other work | Section 3 |
+| How a round runs, step by step | Sections 4 and 5 |
+| What could go wrong, and the defenses | Section 6 |
+| Where it could be used | Section 7 |
+| Staking, governance and public goods | Section 8 |
+| What is still unsolved | Section 9 |
+
+<details>
+<summary><b>Read the abstract</b></summary>
+<br>
 
 AI runs on data, yet much of the world's most valuable data sits at the edges, often idle: on phones and laptops, in vehicles and home devices, and in the systems of small firms, farms, schools and clinics. Learning from it usually means sweeping it into a few large data centers, which leaves most of it out and leaves the resulting AI in few hands. Infinitezero Network is designed as a background layer for shared learning, open to build on in the way the web is. Like bees in a swarm, each device works its own patch and the whole hive benefits: many small contributions, made where the data already is, together improve open-source AI models that anyone can use.
 
@@ -18,23 +51,39 @@ It leverages three elements:
 
 The aim is to avoid a central gatekeeper: a single company or institution that decides who may take part and who benefits. Data owners choose what they contribute to, and training follows open rules that anyone can inspect. In this way Infinitezero opens access to, and contribution toward, AI training resources, so that AI can improve quietly in the background, for everyone, with no single owner.
 
-## About this paper
+</details>
 
-The paper describes the design of the protocol, which may change. It is not an offer of any token, or financial or legal advice. Please read the notice on page 2.
+<details>
+<summary><b>Cite the white paper</b></summary>
+<br>
 
-For how the network works today, see the [documentation](https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation).
+```bibtex
+@misc{nash2026infinitezero,
+  title  = {Infinitezero Network. Decentralized intelligence: training AI where the data lives},
+  author = {Nash, Abraham},
+  year   = {2026},
+  month  = dec,
+  note   = {Version 2},
+  url    = {https://github.com/InfiniteZeroFoundation/White-Paper}
+}
+```
 
-## Earlier version
+</details>
 
-**[Decentralized Intelligence Network (DIN)](Decentralized%20Intelligence%20Network%20%28DIN%29.pdf)** · 23 pages
+## Go further
 
-This is the original paper, kept here for continuity. Abraham Nash wrote it while a PhD student in the Department of Computer Science, University of Oxford, and it is also on [arXiv](https://arxiv.org/abs/2407.02461). The project has since been renamed from DIN to Infinitezero, and version 2 replaces it as the description of the design.
+- **[Website](https://infinitezero.network)**
+- **[DevNet](https://github.com/InfiniteZeroFoundation/DevNet)**: the code, and [how the network works today](https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation)
+- **[Protocol proposals (IZPs)](https://github.com/InfiniteZeroFoundation/IZPs)**: how changes are proposed and agreed
 
-## Links
+Questions: abrahamnash@protonmail.com
 
-- [Website](https://infinitezero.network)
-- [Infinitezero on GitHub](https://github.com/InfiniteZeroFoundation)
-- [DevNet](https://github.com/InfiniteZeroFoundation/DevNet): the protocol's code
-- [Protocol proposals (IZPs)](https://github.com/InfiniteZeroFoundation/IZPs): how changes are proposed and agreed
+## Archive
 
-Questions about the paper: abrahamnash@protonmail.com
+| Paper | Date | |
+| :--- | :--- | :--- |
+| [Decentralized Intelligence Network (DIN)](archive/Decentralized%20Intelligence%20Network%20%28DIN%29.pdf) | 2024 | The original paper, 23 pages, also on [arXiv](https://arxiv.org/abs/2407.02461). Abraham Nash wrote it as a PhD student in the Department of Computer Science, University of Oxford. The project has since been renamed, and version 2 replaces it. |
+
+---
+
+<sub>These papers describe the design of the protocol, which may change. They are not an offer of any token, or financial or legal advice. Please read the notice on page 2 of the white paper.</sub>

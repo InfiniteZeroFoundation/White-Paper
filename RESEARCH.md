@@ -43,6 +43,7 @@ Keeping bad updates out.
 | [FLTrust](https://arxiv.org/abs/2012.13995) (2020) | The server judges updates against a small, clean dataset of its own. | The closest match to auditors with held-back test data. |
 | [How To Backdoor Federated Learning](https://arxiv.org/abs/1807.00459) (2020) | One participant can hide a secret behavior while the model still scores well. | Our scoring won't catch this. The white paper says so. |
 | [Do We Really Need New Byzantine-robust Aggregation Rules?](https://arxiv.org/abs/2501.17381) (2025) | Strengthening the simple old rules can work as well as inventing new ones. | A reason to keep things simple. |
+| [DAO-FL](https://doi.org/10.36227/techrxiv.24546502) (2023, preprint) | Uses smart-contract DAOs and membership tokens to check incoming local updates and approve global model updates by multisignature, evaluated qualitatively. | An earlier design for separating on-chain input checking from update approval, though without our staked validators or scoring. |
 
 **Related work here:** [an untrained copy passes the audit, DevNet #442](https://github.com/InfiniteZeroFoundation/DevNet/issues/442)
 
@@ -65,6 +66,7 @@ Aggregators must produce identical files, or honest ones could be penalized.
 | [Federated Learning with Buffered Asynchronous Aggregation](https://arxiv.org/abs/2106.06639) (2022) | Waiting for everyone stops paying off beyond a few hundred devices at once. Collect updates in a buffer instead. | Our rounds open and close for everyone at once. This is one way to relax that. |
 | [Semi-asynchronous Federated Learning in Flower](https://arxiv.org/abs/2606.24230) (2026) | Moves on once enough devices finish. It beat waiting when some were slow, in simulation. | A practical middle step, built in open-source code. |
 | [On the Convergence of FedAvg on Non-IID Data](https://arxiv.org/abs/1907.02189) (2020) | Averaging still gets there when everyone's data is different, but more slowly. | Real homes and farms are never alike. |
+| [Device-Tier Heterogeneity in Federated Health-Risk Scoring](https://arxiv.org/abs/2611.35495) (2026) | On public health survey data (n ≈ 9,360) and a consumer CPU, training only on features every device shares lost 15.6 AUROC points; averaging each weight over only the devices that observe that feature recovered 13.9 points and converged in 2 rounds instead of 26. | Real devices differ in what they can measure, not just how fast they are; also shows how per-tier contribution maps to a simple reward ladder. |
 
 **Related work here:** [a round that can't finish gets stuck, DevNet #222](https://github.com/InfiniteZeroFoundation/DevNet/issues/222) and [#440](https://github.com/InfiniteZeroFoundation/DevNet/issues/440)
 
@@ -75,6 +77,7 @@ Aggregators must produce identical files, or honest ones could be penalized.
 | [Mechanisms that Incentivize Data Sharing in Federated Learning](https://arxiv.org/abs/2207.04557) (2022) | People are tempted to take the model and give little. Giving better models to those who contribute more fixes that, with no money involved. | A way to make taking part worthwhile without paying for it. |
 | [A Principled Approach to Data Valuation for Federated Learning](https://arxiv.org/abs/2009.06192) (2020) | A fair way to work out how much each contribution was worth. | Relevant to enterprise use, where a price is needed. |
 | [Threshold KNN-Shapley](https://arxiv.org/abs/2308.15709) (2023) | A faster and more private way to value data. | Shows that valuing data and protecting it can go together. |
+| [FL-Incentivizer](https://doi.org/10.1109/ACCESS.2023.3235484) (2023) | Smart contracts pay participating devices with ERC-20 tokens and turn the resulting global model into a tradeable ERC-721 NFT, evaluated qualitatively on a single-round prototype. | An early on-chain pattern for rewarding trainers and representing model ownership, though it doesn't score update quality. |
 
 ## AI agents
 
@@ -94,6 +97,8 @@ Others share computing power, models or data. Infinitezero shares learning: the 
 | [FLock](https://arxiv.org/abs/2211.04344) | Federated learning on a blockchain. Everyone stakes, and a random committee votes on the combined model. | The closest to us. Our Participants don't stake, checking is a separate role, and each update is scored *before* it is combined. |
 | [BFLC](https://arxiv.org/abs/2004.00773) | Replaces the central server with a committee that checks updates. | Community managers approve devices. We are open to anyone, and checking is a separate role. |
 | [Swarm Learning](https://doi.org/10.1038/s41586-021-03583-3) | Clinical models trained together over a permissioned blockchain. | Known institutions only. We are open to anyone. |
+| [ST-BFL](https://doi.org/10.1109/ACCESS.2021.3128622) | Cross-silo federated learning on a blockchain using homomorphic encryption, aggregators, verifiers and smart contracts. In simulation it matched plain federated learning's accuracy at higher compute and communication cost. | Targets cross-silo setups with heavier encryption; we coordinate open participation and check updates by scoring them. |
+| [FLchain](https://doi.org/10.23919/APNOMS.2019.8892848) | Edge-network blockchain architecture that uses separate channels per model, logs local updates on-chain and tracks the global model in a state trie. Evaluated qualitatively for provenance and auditability. | Stores local model parameters on the ledger itself; we keep model artifacts off-chain and coordinate rounds and checks on-chain. |
 
 **Computing power, to train a model together**
 

@@ -16,7 +16,7 @@ Infinitezero is an open network for training AI. The model travels to the data, 
 <a href="Infinitezero-Whitepaper.pdf"><img src="assets/whitepaper-cover.jpg" width="270" alt="Cover of the Infinitezero white paper"></a>
 <h3><a href="Infinitezero-Whitepaper.pdf">White paper</a></h3>
 <b>The full design.</b> Protocol, threat model and references.<br>
-<sub>37 pages · December 2026</sub>
+<sub>36 pages · December 2026</sub>
 </td>
 </tr>
 </table>
@@ -41,15 +41,15 @@ Infinitezero is an open network for training AI. The model travels to the data, 
 <summary><b>Read the abstract</b></summary>
 <br>
 
-AI runs on data, yet much of the world's most valuable data sits at the edges, often idle: on phones and laptops, in vehicles and home devices, and in the systems of small firms, farms, schools and clinics. Learning from it usually means sweeping it into a few large data centers, which leaves most of it out and leaves the resulting AI in few hands. Infinitezero Network is designed as a background layer for shared learning, open to build on in the way the web is. Like bees in a swarm, each device works its own patch and the whole hive benefits: many small contributions, made where the data already is, together improve open-source AI models that anyone can use.
+AI runs on data, yet much of the world's most valuable data sits at the edges, often idle: on phones and laptops, in vehicles and home devices, and in the systems of small firms, farms, schools and clinics. Learning from it usually means sweeping it into a few large data centers, which leaves most of it out and leaves the resulting AI in few hands. Infinitezero Network is designed as a background layer for shared learning, open to build on in the way the web is. It is meant to sit behind apps and services, out of sight: many small contributions, made where the data already is, together improve open-source AI models that anyone can use.
 
-It leverages three elements:
+It uses three elements:
 
 1. decentralized data stores, this paper's name for the many places where data already lives, so that it stays with its owners;
 2. a scalable federated learning protocol implemented on a public blockchain for decentralized AI training, in which the model travels to the data and only model parameter updates are shared; and
 3. a trustless mechanism, meaning one where work is checked instead of taken on trust, that audits every contribution and pays the independent Validators who check and combine the work.
 
-The aim is to avoid a central gatekeeper: a single company or institution that decides who may take part and who benefits. Data owners choose what they contribute to, and training follows open rules that anyone can inspect. In this way Infinitezero opens access to, and contribution toward, AI training resources, so that AI can improve quietly in the background, for everyone, with no single owner.
+The aim is to avoid a central gatekeeper: a single company or institution that decides who may take part and who benefits. Data is used only if its holder agrees, and training follows open rules that anyone can inspect. In this way Infinitezero opens access to, and contribution toward, AI training resources, so that AI can improve quietly in the background, for everyone, with no single owner.
 
 </details>
 
@@ -76,7 +76,7 @@ The aim is to avoid a central gatekeeper: a single company or institution that d
 - **[DevNet](https://github.com/InfiniteZeroFoundation/DevNet)**: the code, and [how the network works today](https://github.com/InfiniteZeroFoundation/DevNet/tree/develop/Documentation)
 - **[Protocol proposals (IZPs)](https://github.com/InfiniteZeroFoundation/IZPs)**: how changes are proposed and agreed
 
-Questions: abrahamnash@protonmail.com
+Questions: hello@infinitezero.network
 
 ## Archive
 

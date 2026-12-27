@@ -34,7 +34,7 @@ Infinitezero is an open network for training AI. The model travels to the data, 
 | How a round runs, step by step | Sections 4 and 5 |
 | What could go wrong, and the defenses | Section 6 |
 | Where it sits, what it trains and where it could be used | Section 7, Figure 4 |
-| Staking, governance and public goods | Section 8 |
+| Staking, governance, public goods and data protection | Section 8 |
 | What is still unsolved, and what test networks should measure | Section 9 |
 
 <details>

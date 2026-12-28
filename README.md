@@ -32,10 +32,10 @@ Infinitezero is an open network for training AI. The model travels to the data, 
 | The problem, and why data stays put | Sections 1 and 2 |
 | How it differs from other decentralized AI projects | Section 3, Tables 1 and 2 |
 | How a round runs, step by step | Sections 4 and 5 |
-| What could go wrong, and the defenses | Section 6 |
+| What could go wrong, and the defenses | Section 6, Table 3 |
 | Where it sits, what it trains and where it could be used | Section 7, Figure 4 |
-| Staking, governance, public goods and data protection | Section 8 |
-| What is still unsolved, and what test networks should measure | Section 9 |
+| Staking, how decisions are made, and how far data travels | Section 8, Table 7, Figure 5 |
+| What is still unsolved, and what test networks should measure | Section 9, Table 8 |
 
 <details>
 <summary><b>Read the abstract</b></summary>

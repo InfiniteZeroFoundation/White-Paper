@@ -16,7 +16,7 @@ Infinitezero is an open network for training AI. The model travels to the data, 
 <a href="Infinitezero-Whitepaper.pdf"><img src="assets/whitepaper-cover.jpg" width="270" alt="Cover of the Infinitezero white paper"></a>
 <h3><a href="Infinitezero-Whitepaper.pdf">White paper</a></h3>
 <b>The full design.</b> Protocol, threat model and references.<br>
-<sub>39 pages · December 2026</sub>
+<sub>39 pages · January 2027</sub>
 </td>
 </tr>
 </table>
